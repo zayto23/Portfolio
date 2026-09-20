@@ -1,6 +1,8 @@
-# SiteBuildMyLife
-*Premier projet de site web de type 'Build My Life'*
+# Portfolio
+*Ceci est mon site Portfolio servant de vitrine à mon parcours pro*
 
+
+Rappel: Commandes de base Git
  git add  .
  git add -A  (noveaux fichiers)
  git commit -m "nom"
