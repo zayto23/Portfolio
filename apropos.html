@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title> Saad Chaibate - A propos de moi </title> 
+    </head>
+
+    <script>
+        const page = location.pathname.split("/").pop() || "index.html";
+        document.querySelectorAll(".barre nav a").forEach(lien => {
+        lien.classList.toggle("actif", lien.getAttribute("href") === page);
+        });
+    </script>
+
+    <header class="barre">
+            <nav>
+                <a href="index.html">Accueil</a>
+                <a href="apropos.html" class ="actif">À propos de moi</a>
+            </nav>
+            <a class="contact" href="contact.html">Contact</a>
+    </header>
+        <body>
+            <h1>MA FORMATION</h1>
+            <div class="cadres">
+                <a class="cadre" href="BUT1.html"><span>1re année</span></a>
+                <a class="cadre" href="BUT2.html"><span>2e année</span></a>
+                <a class="cadre" href="BUT3.html"><span>3e année</span></a>
+            </div>
+
+            <h2>MES COMPETENCES</h2>
+        </body>
+
+</html>

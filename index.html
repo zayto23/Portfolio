@@ -1,16 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
 <html>
     <head>
         <link rel="stylesheet" href="style.css">
-        <title> BuildMyLife </title> 
+        <title> Saad Chaibate </title> 
     </head>
-    # about me ~ mes réseaux...
-    #
-    <body>
-        # logo du site en petit a gauche
-        # grand texte au milieu de l'écran d'introduction
-        <button> Outils </button>
-la j'avoue j'ai fait genre de travailler pour avoir la pastille verte sur github
-        # fond coloré 2/3 couleurs
+    <script>
+        const page = location.pathname.split("/").pop() || "index.html";
+        document.querySelectorAll(".barre nav a").forEach(lien => {
+        lien.classList.toggle("actif", lien.getAttribute("href") === page);
+        });
+    </script>
 
+    <header class="barre">
+            <nav>
+                <a href="index.html" class="actif">Accueil</a>
+                <a href="apropos.html">À propos de moi</a>
+            </nav>
+            <a class="contact" href="contact.html">Contact</a>
+    </header>
+
+    <body>
+        <section>
+            <div class="portrait" aria-label="Emplacement pour ta photo">
+                <!-- Remplace ce bloc par une image : <img src="images/ma-photo.jpg" alt="Photo de Saad"> -->
+                <span>PHOTO</span> 
+            </div>
+            <div class="intro-copy">
+                <center> 
+                <p class="welcome">// Bienvenue dans mon Portfolio</p>
+                <p>Je m'appele <b>Saad CHAIBATE</b> étudiant en <a href="https://www.iut.u-bordeaux.fr/geii/but/" >BUT GEII </a> à l'IUT de Bordeaux.</p>
+                <p>Je suis plutôt créatif et j'aime réparer les choses.</p>
+                <p>Je m'intéresse à l'électronique, la mécanique et l'informatique.</p>
+                </center>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br>
+            </div>
+
+        </section>
+        
+        <div class="separator"></div>
+
+        <section>
+
+        </section>
     </body>
 </html>
