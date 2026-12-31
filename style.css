@@ -1,8 +1,8 @@
 body {
  background-color:rgb(02, 02, 17);
- color: rgb(255, 255, 255);
+ color: #ffffff;
  font-family: Verdana, sans-serif;
- font-size: 150%;
+ font-size: 100%;
  }
 
 .barre {
@@ -73,34 +73,22 @@ body {
   transition: transform .2s, background .2s;
 }
 
-.portrait { 
-  width: 160px; 
-  height: 185px; 
-  margin: 24px auto 0; 
-  background: var(--ardoise); 
-  border-radius: 8px; 
-  display: grid; 
-  place-items: center; 
-  color: #000; 
-  font-family: var(--titre); 
-  object-fit: cover; }
 .portrait {
-  width: 168px;
-  height: 168px;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
+  width: 300px;
+  max-width: 100%;
+  margin: 24px auto 32px;
   border-radius: 13px;
-  background: var(--blue);
-  color: var(--night);
-  font-size: 25px;
-  font-weight: 800;
-  margin-bottom: 32px;
+  overflow: hidden;
+}
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .intro-copy{
-    font-size: 18px;
-    text-align: center; 
+  font-size: 17px;
+  text-align: center; 
   color:#698eec; 
   line-height: 1; 
   margin-top: 40px; 
@@ -112,14 +100,17 @@ body {
 
 
 
-
 /* PAGE A PROPOS */
+
+.titre{
+
+}
 
 .cadres {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 20px;
-  max-width: 900px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 20px;
 }
@@ -128,6 +119,7 @@ body {
   aspect-ratio: 3 / 4;
   display: grid;
   place-items: center;
+  border-radius: 4px;
   overflow: hidden;
   background: #fff;
   border: 1px solid #ccc;
@@ -145,4 +137,20 @@ body {
 .cadre:hover,
 .cadre:focus-visible {
   outline: 3px solid #4a7dff;
+}
+
+.cadre span {
+  position: absolute;
+  inset: 0;               
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font: bold 2rem Arial, sans-serif;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, .9);
+  transition: transform .3s ease;
+}
+
+.cadre:hover span,
+.cadre:focus-visible span {
+  transform: translateY(-40px);
 }
