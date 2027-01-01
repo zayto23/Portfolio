@@ -1,5 +1,6 @@
 # Portfolio
-*Ceci est mon site Portfolio servant de vitrine à mon parcours pro*
+*Ceci est mon site Portfolio servant de vitrine à mon parcours scolaire et professionnel*
+Il contient l'ensemble des projets réalisé lors de mes études en BUT GEII mais aussi ce que jai pu faire dans le monde pro
 
 
 Rappel: Commandes de base Git
