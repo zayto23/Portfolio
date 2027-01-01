@@ -79,11 +79,16 @@ body {
   margin: 24px auto 32px;
   border-radius: 13px;
   overflow: hidden;
+  transition: box-shadow .9s ease;
 }
 .portrait img {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.portrait:hover {
+  box-shadow: 0 0 28px 10px rgba(74, 125, 255, .6);
 }
 
 .intro-copy{
